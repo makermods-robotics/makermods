@@ -1,0 +1,56 @@
+[submodule "hardware/maker-arm"]
+	path = hardware/maker-arm
+	url = https://github.com/makermods-robotics/maker-arm-hardware.git
+	branch = main
+[submodule "hardware/metal-arm"]
+	path = hardware/metal-arm
+	url = https://github.com/makermods-robotics/metal-hardware.git
+	branch = main
+[submodule "hardware/xlerobot"]
+	path = hardware/xlerobot
+	url = https://github.com/makermods-robotics/MakerMods-XLeRobot.git
+	branch = main
+[submodule "sdk/python/maker-arm"]
+	path = sdk/python/maker-arm
+	url = https://github.com/makermods-robotics/maker-arm-sdk.git
+	branch = main
+[submodule "sdk/python/metal-arm"]
+	path = sdk/python/metal-arm
+	url = https://github.com/makermods-robotics/metal-arm-sdk.git
+	branch = main
+[submodule "sdk/typescript/arms"]
+	path = sdk/typescript/arms
+	url = https://github.com/makermods-robotics/makermods-arm-ts.git
+	branch = main
+[submodule "sdk/typescript/dreamlabs"]
+	path = sdk/typescript/dreamlabs
+	url = https://github.com/makermods-robotics/dream-typescript-client.git
+	branch = main
+[submodule "integrations/dream1-playground"]
+	path = integrations/dream1-playground
+	url = https://github.com/makermods-robotics/makermods-playground-python.git
+	branch = main
+[submodule "integrations/llm-harness"]
+	path = integrations/llm-harness
+	url = https://github.com/makermods-robotics/makermods-llm-harness.git
+	branch = main
+[submodule "integrations/lerobot"]
+	path = integrations/lerobot
+	url = https://github.com/makermods-robotics/lerobot-MakerMods.git
+	branch = main
+[submodule "integrations/ros2"]
+	path = integrations/ros2
+	url = https://github.com/makermods-robotics/metal-python-ros.git
+	branch = humble
+[submodule "integrations/ros2-data-collection"]
+	path = integrations/ros2-data-collection
+	url = https://github.com/makermods-robotics/metal-data-collection.git
+	branch = main
+[submodule "apps/makermods-lab"]
+	path = apps/makermods-lab
+	url = https://github.com/makermods-robotics/makermodslab.git
+	branch = main
+[submodule "apps/lerobot-ui"]
+	path = apps/lerobot-ui
+	url = https://github.com/makermods-robotics/MakerMods-App.git
+	branch = main
